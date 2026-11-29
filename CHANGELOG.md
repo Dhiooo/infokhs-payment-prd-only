@@ -2,6 +2,10 @@
 
 Semua perubahan penting pada prototipe **Menu Pembayaran Info KHS (Versi PRD Only)** didokumentasikan di file ini.
 
+## [1.3.2] - 2026-11-29
+### Fixed
+- Mengunci *scroll* halaman utama (`body`) dan menambahkan `overscroll-contain` saat modal konfirmasi akhir terbuka agar halaman latar belakang tidak ikut bergulir.
+
 ## [1.3.1] - 2026-11-27
 ### Added
 - Menambahkan tautan *live deployment* produksi pada server Vercel (`https://infokhs-payment-prd-only-fylu.vercel.app/`) di `README.md`.

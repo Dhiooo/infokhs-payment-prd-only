@@ -24,6 +24,11 @@
   pointer-events: none;
 }
 
+/* Mengunci scroll halaman utama saat modal konfirmasi akhir terbuka */
+body:has(#confirmation-modal:not(.hidden)) {
+  overflow: hidden;
+}
+
 /* Animasi halus saat modal konfirmasi muncul */
 @keyframes modalFadeIn {
   from {

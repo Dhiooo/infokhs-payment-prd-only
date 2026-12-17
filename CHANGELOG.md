@@ -2,6 +2,13 @@
 
 Semua perubahan penting pada prototipe **Menu Pembayaran Info KHS (Versi PRD Only)** didokumentasikan di file ini.
 
+## [1.3.4] - 2026-12-17
+### Added
+- Menambahkan folder `database/` berisi rancangan skema relasional MySQL (`schema.sql`), data simulasi (`seed_dummy.sql`) yang selaras dengan `js/data/mockBillingData.js`, serta dokumentasi singkat (`database/README.md`).
+
+### Fixed
+- Melengkapi bagian akhir Bab 10.2 `README.md` yang terpotong, memperbaiki sintaks perintah `git clone`, dan menambahkan `database/` pada daftar struktur file Bab 10.1.
+
 ## [1.3.3] - 2026-12-17
 ### Changed
 - Menambahkan tautan *repository* GitHub pada bagian header `README.md`.

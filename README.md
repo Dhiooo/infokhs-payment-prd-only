@@ -3,6 +3,7 @@
 **Nama Mahasiswa:** Mochammad Eriza Anwar  
 **NIM:** 202310370311197  
 **Tanggal Analisis:** 27 November 2026  
+**Repository GitHub:** [https://github.com/dhiooo/infokhs-payment-prd-only](https://github.com/dhiooo/infokhs-payment-prd-only)  
 **Live Deployment (Vercel):** [https://infokhs-payment-prd-only-fylu.vercel.app/](https://infokhs-payment-prd-only-fylu.vercel.app/)  
 **Live Deployment (GitHub Pages):** [https://dhiooo.github.io/infokhs-payment-prd-only/](https://dhiooo.github.io/infokhs-payment-prd-only/)
 
@@ -76,10 +77,26 @@ Desain antarmuka portal pembayaran bank pihak ketiga (*Payment Gateway*, *Virtua
 ---
 
 ## 10. ARSITEKTUR KODE & CARA MENJALANKAN
+
+### 10.1 Struktur File
+* `README.md` — Dokumen spesifikasi PRD, tautan deployment, dan panduan menjalankan proyek.
+* `CHANGELOG.md` — Riwayat versi dan perubahan proyek.
 * `index.html` — Struktur halaman utama dan modal konfirmasi.
 * `css/styles.css` — Konfigurasi gaya kustom dan *state* visual elemen terkunci.
 * `js/data/mockBillingData.js` — Data simulasi tagihan semester mahasiswa UMM.
 * `js/utils/formatter.js` — Fungsi pemformatan mata uang IDR dan simulasi pengambilan data.
-* `js/components/` — Modul komponen antarmuka (`billingTable.js`, `summaryBar.js`, `confirmModal.js`).
+* `js/components/billingTable.js` — Komponen tabel daftar tagihan dan interaksi *checkbox*.
+* `js/components/summaryBar.js` — Komponen panel ringkasan pembayaran mengambang (*sticky*).
+* `js/components/confirmModal.js` — Komponen modal validasi identitas dan konfirmasi akhir.
 * `js/app.js` — Pengelola *state* aplikasi dan *event listeners*.
-* `docs/ACCEPTANCE_TEST.md` — Checklist hasil pengujian *Acceptance Criteria*.
+* `docs/ACCEPTANCE_TEST.md` — Checklist hasil pengujian *Acceptance Criteria* (`AC-01` s/d `AC-07`).
+
+### 10.2 Cara Menjalankan
+**Opsi A — Akses Online (Tanpa Instalasi)**
+1. Buka tautan [Vercel](https://infokhs-payment-prd-only-fylu.vercel.app/) atau [GitHub Pages](https://dhiooo.github.io/infokhs-payment-prd-only/) melalui *browser*.
+
+**Opsi B — Jalankan Secara Lokal**
+1. *Clone* repository ini:
+   ```bash
+   git clone [https://github.com/dhiooo/infokhs-payment-prd-only.git](https://github.com/dhiooo/infokhs-payment-prd-only.git)
+   cd infokhs-payment-prd-only

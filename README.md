@@ -89,21 +89,6 @@ Desain antarmuka portal pembayaran bank pihak ketiga (*Payment Gateway*, *Virtua
 * `js/components/summaryBar.js` — Komponen panel ringkasan pembayaran mengambang (*sticky*).
 * `js/components/confirmModal.js` — Komponen modal validasi identitas dan konfirmasi akhir.
 * `js/app.js` — Pengelola *state* aplikasi dan *event listeners*.
-* `docs/ACCEPTANCE_TEST.md` — Checklist hasil pengujian *Acceptance Criteria* (`AC-01` s/d `AC-07`).
-
-## 10. ARSITEKTUR KODE & CARA MENJALANKAN
-
-### 10.1 Struktur File
-* `README.md` — Dokumen spesifikasi PRD, tautan deployment, dan panduan menjalankan proyek.
-* `CHANGELOG.md` — Riwayat versi dan perubahan proyek.
-* `index.html` — Struktur halaman utama dan modal konfirmasi.
-* `css/styles.css` — Konfigurasi gaya kustom dan *state* visual elemen terkunci.
-* `js/data/mockBillingData.js` — Data simulasi tagihan semester mahasiswa UMM.
-* `js/utils/formatter.js` — Fungsi pemformatan mata uang IDR dan simulasi pengambilan data.
-* `js/components/billingTable.js` — Komponen tabel daftar tagihan dan interaksi *checkbox*.
-* `js/components/summaryBar.js` — Komponen panel ringkasan pembayaran mengambang (*sticky*).
-* `js/components/confirmModal.js` — Komponen modal validasi identitas dan konfirmasi akhir.
-* `js/app.js` — Pengelola *state* aplikasi dan *event listeners*.
 * `database/` — Rancangan skema SQL dan data *dummy* siap pakai (`schema.sql`, `seed_dummy.sql`, `README.md`).
 * `docs/ACCEPTANCE_TEST.md` — Checklist hasil pengujian *Acceptance Criteria* (`AC-01` s/d `AC-07`).
 
